@@ -1,0 +1,15 @@
+feedback.csv.bak
+triage.json
+__pycache__/
+
+# Local secrets and generated/private data
+.env
+.env.*
+!.env.example
+*.tmp
+node_modules/
+__pycache__/
+*.pyc
+triage.json
+feedback.csv
+feedback.csv.bak
